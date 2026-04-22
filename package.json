@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/it-creators-project-meblerija",
+    "build": "vite build --base=/js_125_yevhenii-priadko/",
     "preview": "vite preview"
   },
   "devDependencies": {
